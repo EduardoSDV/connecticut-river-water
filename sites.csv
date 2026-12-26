@@ -1,0 +1,17 @@
+site,name,state,old_id,new_id,lat,lon,rain_station,flow_gauge,note
+putney,Putney Rowing Club Docks,VT,,VT-CTR_157.5,42.960700,-72.521900,USC00193229,01170500,
+pauchaug,Pauchaug Boat Ramp,MA,MAG7,MA-CTR_135.7,42.715540,-72.452724,USC00193229,01170500,
+barton_cove,Barton Cove Boat Ramp,MA,MAG4,MA-CTR_122.5,42.607587,-72.541766,USC00193229,01170500,
+rock_dam,Connecticut River at the Rock Dam,MA,,MA-CTR_119.6,42.595245,-72.579496,USC00193229,01170500,
+sunderland,Sunderland Boat Ramp,MA,CRS1,MA-CTR_109.1,42.467340,-72.583361,USC00198278,01170500,
+northampton_beach,Northampton Beach,MA,,MA-CTR_097.3,42.343956,-72.634917,USC00190120,01170500,
+umass_dock,UMass/DCR Boat Dock,MA,CRN1,MA-CTR_095.9,42.335269,-72.620142,USC00190120,01170500,
+oxbow,Oxbow Boat Ramp,MA,OXE1,MA-OXE_00.1,42.288414,-72.618353,USC00190120,01170500,"Side water: the Oxbow mixes a tributary with the river"
+brunelles,Brunelle's Marina,MA,,MA-CTR_088.8,42.263335,-72.601340,USC00190120,01170500,
+brunelles_old,Brunelle's Marina (2012-2021 record),MA,MAH4,,42.194533,-72.599633,USC00190120,01172010,"Same name as brunelles, but the recorded position is 7.6 km further south. Kept separate until someone confirms which is right"
+berchulski,Berchulski Fisherman Access,MA,MAC4,MA-CTR_082.5,42.210466,-72.590777,USC00190120,01172010,
+jones_ferry,Jones Ferry Access Center,MA,MAH3,MA-CTR_080.2,42.172379,-72.629898,USW00014775,01172010,
+medina_st,Medina St Boat Ramp,MA,MAC3,MA-CTR_078.8,42.152702,-72.624522,USW00014775,01172010,
+riverfront_club,Pioneer Valley Riverfront Club,MA,MAC1,MA-CTR_075.4,42.110083,-72.612883,USW00014775,01184000,"Called North End Bridge / North Riverfront Park before 2022"
+pynchon,Pynchon Point Park,MA,MAH2,MA-CTR_072.9,42.083300,-72.585449,USW00014775,01184000,
+yacht_club,Pioneer Valley Yacht Club,MA,MAH1,MA-CTR_071.4,42.063513,-72.593290,USW00014775,01184000,
