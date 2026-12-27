@@ -70,9 +70,7 @@ Citations:
 - **The model misses dirt that comes without rain.** All three misses in 2025 followed two nearly dry days.
 - **2026 is not in the federal portal yet.** The Conservancy shows it on its own website.
 
-## How AI was used
-
-Claude, an AI model made by Anthropic, found the data, wrote the first draft of the code and text here, and ran the first checks. Eduardo makes the main choices. They are listed below as they are made.
+## Choices made before the final test
 
 - What counts as unsafe: 235 or more, the Conservancy's swimming limit (chosen December 24, 2026).
 - Which model to trust: place and rain, over adding river flow or using boosted trees (December 24, 2026, before 2025 was opened).
