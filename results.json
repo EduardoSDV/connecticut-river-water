@@ -1,0 +1,176 @@
+{
+ "tests": 1935,
+ "places": 16,
+ "years": [
+  2012,
+  2025
+ ],
+ "earlier": {
+  "unsafe": 373,
+  "safe": 1384,
+  "model": {
+   "caught": 329,
+   "false_alarms": 570
+  },
+  "history": {
+   "caught": 309,
+   "false_alarms": 565
+  },
+  "rule": {
+   "caught": 268,
+   "false_alarms": 544
+  }
+ },
+ "final": {
+  "unsafe": 18,
+  "safe": 134,
+  "model": {
+   "caught": 15,
+   "false_alarms": 57
+  },
+  "history": {
+   "caught": 13,
+   "false_alarms": 55
+  },
+  "rule": {
+   "caught": 10,
+   "false_alarms": 46
+  }
+ },
+ "by_place": [
+  {
+   "site": "putney",
+   "name": "Putney Rowing Club Docks",
+   "tests": 22,
+   "unsafe": 2
+  },
+  {
+   "site": "pauchaug",
+   "name": "Pauchaug Boat Ramp",
+   "tests": 111,
+   "unsafe": 6
+  },
+  {
+   "site": "barton_cove",
+   "name": "Barton Cove Boat Ramp",
+   "tests": 223,
+   "unsafe": 73
+  },
+  {
+   "site": "rock_dam",
+   "name": "Connecticut River at the Rock Dam",
+   "tests": 27,
+   "unsafe": 2
+  },
+  {
+   "site": "sunderland",
+   "name": "Sunderland Boat Ramp",
+   "tests": 227,
+   "unsafe": 27
+  },
+  {
+   "site": "northampton_beach",
+   "name": "Northampton Beach",
+   "tests": 36,
+   "unsafe": 3
+  },
+  {
+   "site": "umass_dock",
+   "name": "UMass/DCR Boat Dock",
+   "tests": 224,
+   "unsafe": 12
+  },
+  {
+   "site": "oxbow",
+   "name": "Oxbow Boat Ramp",
+   "tests": 221,
+   "unsafe": 58
+  },
+  {
+   "site": "brunelles",
+   "name": "Brunelle's Marina",
+   "tests": 44,
+   "unsafe": 12
+  },
+  {
+   "site": "berchulski",
+   "name": "Berchulski Fisherman Access",
+   "tests": 103,
+   "unsafe": 24
+  },
+  {
+   "site": "brunelles_old",
+   "name": "Brunelle's Marina (2012-2021 record)",
+   "tests": 61,
+   "unsafe": 7
+  },
+  {
+   "site": "jones_ferry",
+   "name": "Jones Ferry Access Center",
+   "tests": 113,
+   "unsafe": 20
+  },
+  {
+   "site": "medina_st",
+   "name": "Medina St Boat Ramp",
+   "tests": 84,
+   "unsafe": 29
+  },
+  {
+   "site": "riverfront_club",
+   "name": "Pioneer Valley Riverfront Club",
+   "tests": 108,
+   "unsafe": 47
+  },
+  {
+   "site": "pynchon",
+   "name": "Pynchon Point Park",
+   "tests": 69,
+   "unsafe": 27
+  },
+  {
+   "site": "yacht_club",
+   "name": "Pioneer Valley Yacht Club",
+   "tests": 106,
+   "unsafe": 31
+  }
+ ],
+ "model": {
+  "start": -1.676537,
+  "rain": [
+   {
+    "weight": 0.572226,
+    "mean": 0.118796,
+    "scale": 0.238613
+   },
+   {
+    "weight": 0.382905,
+    "mean": 0.237993,
+    "scale": 0.323132
+   },
+   {
+    "weight": 0.227947,
+    "mean": 0.628272,
+    "scale": 0.455671
+   }
+  ],
+  "place": {
+   "barton_cove": 0.941988,
+   "berchulski": 0.351255,
+   "brunelles": 0.45713,
+   "brunelles_old": -0.499218,
+   "jones_ferry": -0.036997,
+   "medina_st": 0.950754,
+   "northampton_beach": -0.905731,
+   "oxbow": 0.487354,
+   "pauchaug": -1.681596,
+   "putney": -0.882608,
+   "pynchon": 1.220283,
+   "riverfront_club": 1.321677,
+   "rock_dam": -0.744507,
+   "sunderland": -0.734922,
+   "umass_dock": -1.63956,
+   "yacht_club": 0.667403
+  }
+ }
+}

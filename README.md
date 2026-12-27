@@ -1,8 +1,14 @@
 # Is the Connecticut River clean enough today?
 
+[![Tests](https://github.com/EduardoSDV/connecticut-river-water/actions/workflows/tests.yml/badge.svg)](https://github.com/EduardoSDV/connecticut-river-water/actions/workflows/tests.yml)
+
+**[Read the report and try the model](https://eduardosdv.github.io/connecticut-river-water/)** · [En español](https://eduardosdv.github.io/connecticut-river-water/es/)
+
+![The page where you choose a place and the rain and see the risk](docs/model.png)
+
 Can recent rain and river flow predict when the Connecticut River is too dirty to swim or row in? This project uses 1,935 water tests from 16 places between Putney, Vermont, and the Connecticut state line, taken from 2012 to 2025.
 
-**Status:** step 3 of 4, tested on 2025. There is no public forecast yet, and nothing here is safety advice.
+**Status:** finished and tested on 2025. The web page explains the study and lets you try the model. It isn’t a live forecast, and nothing here is safety advice.
 
 **Result:** the model warns when the risk of unsafe water is 15% or more. We tested it once on 2025, a year it had never seen, which had 18 unsafe tests.
 
@@ -23,6 +29,7 @@ pip install -r requirements.txt
 python get_data.py                (downloads about 23 MB)
 python clean_data.py              (writes data/clean/water_tests.csv)
 pytest
+python report.py                  (measures everything again and writes the web pages)
 jupyter notebook notebooks
 ```
 
@@ -34,7 +41,8 @@ jupyter notebook notebooks
 | `get_data.py` | Downloads the three data sets |
 | `clean_data.py` | Joins them into one table, one row per water test |
 | `model.py` | The chosen model, the unsafe limit and the warning level |
-| `tests/` | Checks the cleaning rules and the model on small made-up examples |
+| `report.py` | Repeats the final test, saves `results.json` and writes the web pages in `docs/` |
+| `tests/` | Checks the cleaning rules, the model and the report on small made-up examples |
 | `notebooks/` | The analysis, one step per notebook |
 
 ## The steps
@@ -42,7 +50,7 @@ jupyter notebook notebooks
 1. **Look at the data**, choose what counts as unsafe, and measure the simple wet-or-dry rule.
 2. **Build a small model** with rain, flow and place, and compare it with that rule and with each place's own history. Test it on whole years it has not seen, because places tested on the same morning share the same rain.
 3. **Open 2025 once**, after every choice is made, and report the result even if it is bad.
-4. **Put it online** in English and Spanish.
+4. **Put it online** in English and Spanish, with the model in the page.
 
 ## Where the data comes from
 
